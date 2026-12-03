@@ -1,6 +1,6 @@
 {
   "name": "@elastic/request-crypto",
-  "version": "3.0.0-alpha.1",
+  "version": "3.0.0",
   "description": "Request Cryptography",
   "type": "module",
   "main": "lib/index.js",
